@@ -1,3 +1,17 @@
 spring:
   application:
     name: showseat
+
+  profiles:
+    default: dev
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+
+  flyway:
+    enabled: true
+
+server:
+  port: 8080

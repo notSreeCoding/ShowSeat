@@ -1,0 +1,96 @@
+### Spring Boot / Maven ###
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Java / Local Data / Logs ###
+*.log
+logs/
+*.mv.db
+*.trace.db
+
+### Frontend (Node / JS / TS) ###
+node_modules/
+.npm/
+.pnpm-store/
+.pnp
+.pnp.*
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+*.tgz
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+.next/
+out/
+.nuxt/
+.output/
+.svelte-kit/
+.angular/
+*.tsbuildinfo
+
+# Caches
+.cache/
+.parcel-cache/
+.vite/
+.turbo/
+.eslintcache
+.stylelintcache
+
+# Testing & coverage
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# Package manager debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+### Environment & Secrets ###
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.template
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
+Desktop.ini
